@@ -13,7 +13,7 @@ The script renders a full log-log breakdown curve spanning $P \cdot d \in [10^{-
 
 ## 🛠️ Technical Details & Specifications
 
-* **Mathematical Foundations:** Evaluates the generalized Paschen relation $V_s(P \cdot d) = \frac{B (P \cdot d)}{\ln(A \cdot P \cdot d) - \ln(\ln(1 + 1/\gamma_{se}))}$ using $B = 255.0$, $A \approx 9.0105\ (\text{mbar}\cdot\text{mm})^{-1}$, and secondary emission term $1.529$, explicitly computing the asymptote $(P \cdot d)_{\text{asymp}} = e^{1.529}/A$ and Stoletow minimum $(P \cdot d)_{\min} = e \cdot (P \cdot d)_{\text{asymp}}$.
+* **Mathematical Foundations:** Evaluates the generalized Paschen relation $V_s(P \cdot d) = \frac{B (P \cdot d)}{\ln(A \cdot P \cdot d) - \ln(\ln(1 + 1/\gamma_{se}))}$ using $B = 255.0$, $A \approx 9.0105\ (\text{mbar}\cdot\text{mm})^{-1}$, and secondary emission term $1.529$, explicitly computing the asymptote $(P \cdot d)\_{\text{asymp}} = e^{1.529}/A$ and Stoletow minimum $(P \cdot d)\_{\min} = e \cdot (P \cdot d)\_{\text{asymp}}$.
 * **Core Dependencies:** `numpy`, `matplotlib`.
 * **Execution Paradigm:** Computes 1,000 logarithmic grid points along the valid branch and generates an annotated color log-log figure (with a monochrome print-ready variant provided in the accompanying manuscript).
 
