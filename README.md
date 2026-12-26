@@ -4,7 +4,7 @@ This component implements the logarithmic analytical modeling of the **Paschen b
 
 ## 📊 Visual Output
 
-The script renders a full log-log breakdown curve spanning $P \cdot d \in [10^{-10}, 3 \times 10^{2}]\ \text{mbar}\cdot\text{mm}$ (Eq. S. III. 29):
+The script renders a full log-log breakdown curve spanning $P \cdot d \in [10^{-10}, 3 \times 10^{2}]\ \text{mbar}\cdot\text{mm}$ (*Eq. S. III. 29*):
 
 * **Valid Paschen Branch & Stoletow Minimum (Circle Marker + Callout Box):** Plots the physical right-hand breakdown curve and highlights the Stoletow minimum at $P \cdot d \approx 1.39\ \text{mbar}\cdot\text{mm}$ ($V_{\min} \approx 355\ \text{V}$) with an explanatory annotation box indicating maximum ionization efficiency and the Townsend avalanche peak.
 * **Stoletow Vertical Asymptote & Forbidden Region:** Marks the critical singularity at $P \cdot d \approx 0.513\ \text{mbar}\cdot\text{mm}$, shading the left-hand forbidden asymptotic region where the logarithmic denominator becomes negative.
